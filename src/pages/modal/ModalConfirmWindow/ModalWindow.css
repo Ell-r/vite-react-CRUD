@@ -1,0 +1,26 @@
+.modal-window{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.49);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.modal-window.active{
+    opacity: 1;
+}
+
+.modal-window-content{
+    background-color: #fff;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    padding: 30px;
+}

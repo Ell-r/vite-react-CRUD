@@ -1,0 +1,20 @@
+.categoriesListTable{
+    width: 95%;
+}
+
+.categoriesListTable button{
+    background-color: white;
+    transition: background-color 0.4s ease;
+}
+
+.categoriesListTable tr {
+    transition: background-color 0.4s ease;
+}
+
+.categoriesListTable tr:hover td {
+    background-color: #f6f6f6;
+}
+
+.categoriesListTable button:hover {
+    background-color: #e8e8e8;
+}
